@@ -1,6 +1,5 @@
 import service.LabContext;
 import ui.LoginFrame;
-
 import javax.swing.SwingUtilities;
 import javax.swing.UIManager;
 
